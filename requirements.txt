@@ -1,4 +1,4 @@
-# Merged requirements.txt (UTF-8)
+# Merged requirements.txt
 aenum==3.1.16
 aiofiles==23.2.1
 aiohappyeyeballs==2.6.1
@@ -132,5 +132,5 @@ websockets==11.0.3
 yacs==0.1.8
 yarl==1.22.0
 zipp==3.23.0
-﻿accelerate==1.10.1
-﻿filelock==3.30.3
+accelerate==1.10.1
+filelock==3.30.3
